@@ -1,4 +1,4 @@
-# Ticket Booking System
+# Evnet Booking System
 
 A comprehensive microservices-based ticket booking system built with Spring Boot, featuring event management, booking services, and an API gateway with security integration.
 
